@@ -1,0 +1,21 @@
+# Changelog
+
+## 2.0.1
+
+- Fixed live network status by querying the local OpenCode API every 2 seconds.
+- Added active-session tool interactions to the agent office.
+- Added OpenCode `build` → installed `opencode` agent mapping.
+- Kept the bridge snapshot as a fallback when the helper process is available.
+- Added Canvas views for the orchestrator tree, public execution trace, and conversation branches.
+- Added selectable public trace details without exposing private chain-of-thought.
+
+## 2.0.0
+
+- Renamed the interface to **DASHBOARD IA**.
+- Added live bridge-state updates.
+- Added responsive overview cards with contextual details.
+- Added detailed model inspection and token composition charts.
+- Reworked the network view as a live agent office.
+- Added model-filtered spending charts.
+- Removed unsupported quota and external-limit claims.
+- Added English and Brazilian Portuguese documentation.
